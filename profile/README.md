@@ -14,7 +14,7 @@ AI is at the core of everything we build. Our platforms use machine learning, na
 
 ### How We Use AI
 
-- **Intelligent Data Validation** — ML models cross-reference 280M+ golden records across 1,200+ data sources to validate addresses, tax IDs, bank accounts, and business registrations in real-time
+- **QubitOn Data Validation** — ML models cross-reference 280M+ golden records across 1,200+ data sources to validate addresses, tax IDs, bank accounts, and business registrations in real-time
 - **Risk Scoring & Anomaly Detection** — AI-driven entity risk assessment combines sanctions screening, adverse media analysis, PEP detection, and behavioral patterns to surface threats before they become losses
 - **Smart Document Processing** — NLP-powered extraction and classification of supplier documents, certifications, and compliance records
 - **Predictive Analytics** — Payment failure prediction, credit risk modeling, and early-pay discount optimization using historical transaction patterns
